@@ -10,5 +10,4 @@ const Post = sequelize.define('Post', {
   },
   createdAt: { type: DataTypes.DATE, defaultValue: DataTypes.NOW },
 });
-
 module.exports = Post;

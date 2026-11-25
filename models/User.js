@@ -6,5 +6,4 @@ const User = sequelize.define('User', {
   email: { type: DataTypes.STRING, unique: true },
   isActive: { type: DataTypes.BOOLEAN, defaultValue: true },
 });
-
 module.exports = User;

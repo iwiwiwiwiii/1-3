@@ -6,5 +6,4 @@ const Book = sequelize.define('Book', {
   year: { type: DataTypes.INTEGER },
   genre: { type: DataTypes.STRING },
 });
-
 module.exports = Book;

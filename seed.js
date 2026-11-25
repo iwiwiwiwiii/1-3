@@ -23,25 +23,25 @@ async function seed() {
 	await Post.bulkCreate([
 		{
 			title: "Alice Post 1",
-			publishedAt: new Date("2023-02-01"),
+			publishedAt: new Date("2026-11-15"),
 			status: "published",
 			authorId: users[0].id,
 		},
 		{
 			title: "Alice Post 2",
-			publishedAt: new Date("2022-12-15"),
+			publishedAt: new Date("2026-11-20"),
 			status: "draft",
 			authorId: users[0].id,
 		},
 		{
 			title: "Bob Post 1",
-			publishedAt: new Date("2023-03-10"),
+			publishedAt: new Date("2026-11-25"),
 			status: "published",
 			authorId: users[1].id,
 		},
 		{
 			title: "Bob Post 2",
-			publishedAt: new Date("2023-01-20"),
+			publishedAt: new Date("2026-11-10"),
 			status: "archived",
 			authorId: users[1].id,
 		},

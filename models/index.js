@@ -9,6 +9,7 @@ const Enrollment = require("./Enrollment");
 const Order = require("./Order");
 const Item = require("./Item");
 
+
 User.hasMany(Post, { foreignKey: "authorId", as: "posts" });
 Post.belongsTo(User, { foreignKey: "authorId", as: "author" });
 

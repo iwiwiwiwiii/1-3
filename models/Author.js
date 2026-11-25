@@ -6,5 +6,4 @@ const Author = sequelize.define('Author', {
   lastName: { type: DataTypes.STRING, allowNull: false },
   country: { type: DataTypes.STRING },
 });
-
 module.exports = Author;

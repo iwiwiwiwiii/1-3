@@ -15,7 +15,7 @@ async function getUsersWithRecentPosts() {
     include: [{
       model: Post,
       as: 'posts',
-      where: { publishedAt: { [Op.gt]: '2023-01-01' } },
+      where: { publishedAt: { [Op.gt]: '2026-11-01' } },
       required: true,
     }],
     order: [
